@@ -23,6 +23,9 @@
   <remote name="bava-gitlab"
           fetch="https://gitlab.com/kaderbava" />
 
+  <remote name="ghub"
+          fetch="https://github.com" />
+
   <remote name="kdrag0n"
           fetch="https://github.com/kdrag0n" />
 
@@ -81,6 +84,8 @@
   <project path="packages/modules/Connectivity" name="packages_modules_Connectivity" groups="pdk-cw-fs,pdk-fs" remote="sdm710" />
   <remove-project name="platform/packages/modules/DnsResolver" />
   <project path="packages/modules/DnsResolver" name="android_packages_modules_DnsResolver" groups="pdk-cw-fs,pdk-fs" remote="LineageOS-LD" />
+  <remove-project name="packages_apps_Dialer" />
+  <project path="packages/apps/Dialer" name="Ghosuto/packages_apps_Dialer" groups="pdk-fs" remote="ghub" revision="17" />
 
   <!-- SELinux -->
   <remove-project name="LineageOS/android_device_qcom_sepolicy_vndr" path="device/qcom/sepolicy_vndr/legacy-um" />
@@ -109,9 +114,9 @@
   <project path="vendor/qcom/opensource/power" name="android_vendor_qcom_opensource_power" groups="qcom,kaanapali-vendor" remote="LineageOS-LD" />
   
   <!-- Device, Vendor & Kernel Trees -->
-  <project path="device/realme/RMX1971" name="device_realme_RMX1971" remote="bava" revision="17-infinity" />
-  <project path="vendor/realme/RMX1971" name="vendor_realme_RMX1971" remote="bava-gitlab" revision="17" />
-  <project path="device/realme/RMX1921" name="device_realme_RMX1921" remote="bava" revision="17-infinity" />
-  <project path="vendor/realme/RMX1921" name="vendor_realme_RMX1921" remote="bava-gitlab" revision="17" />
-  <project path="kernel/realme/sdm710" name="android_kernel_realme_sdm710" remote="bava" revision="17-bpf-r5p" />
+  <project path="device/realme/RMX1901" name="ij-project/device_realme_RMX1901" remote="github" revision="infinity-17" />
+  <project path="vendor/realme/RMX1901" name="ij-project/vendor_realme_RMX1901" remote="github" revision="17" clone-depth="1" />
+  <project path="kernel/realme/sdm710" name="ij-israfil/android_kernel_realme_sdm710" remote="github" revision="17-bpf" clone-depth="1" />
+  <project path="packages/apps/ViPER4AndroidFX" name="ij-israfil/packages_apps_ViPER4AndroidFX" remote="github" revision="v4a_2.7.2" />
+  <project path="vendor/lineage-priv" name="ij-israfil/sign_keys" remote="github" revision="infinity" />
 </manifest>
