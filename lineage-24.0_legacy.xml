@@ -101,6 +101,8 @@
   <!-- Vendor -->
   <remove-project name="vendor_evolution" />
   <project path="vendor/lineage" name="vendor_evolution" remote="sdm710" />
+  <remove-project name="vendor_gms" />
+  <project path="vendor/gms" name="ij-project/vendor_gms" remote="github" revision="cnb" />
   <remove-project name="LineageOS/android_vendor_qcom_opensource_power" />
   <project path="vendor/qcom/opensource/power" name="android_vendor_qcom_opensource_power" groups="qcom,kaanapali-vendor" remote="LineageOS-LD" />
 
