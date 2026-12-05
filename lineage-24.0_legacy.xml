@@ -52,6 +52,10 @@
   <project path="prebuilts/gcc/linux-x86/x86/x86_64-linux-android-4.9" name="LineageOS/android_prebuilts_gcc_linux-x86_x86_x86_64-linux-android-4.9" groups="pdk,linux,x86" clone-depth="1" revision="lineage-19.1" />
   <project path="prebuilts/clang/host/linux-x86/clang-proton" name="proton-clang" remote="kdrag0n" revision="master" clone-depth="1" />
 
+  <!-- Frameworks -->
+  <remove-project name="frameworks_av" />
+  <project path="frameworks/av" name="frameworks_av" groups="pdk,sysui-studio" remote="sdm710" />
+
   <!-- Hardware -->
   <remove-project name="LineageOS/android_hardware_interfaces" />
   <project path="hardware/interfaces" name="android_hardware_interfaces" groups="pdk,sysui-studio" remote="LineageOS-LD" />
